@@ -12,11 +12,11 @@ This repository holds experiments with GitHub Actions workflows, repository sett
 ## What to report privately
 
 - A secret, a credential or personal data committed to this repository by mistake, in a file or in the history.
-- A weakness of the workflows under `.github/` that could let someone change what the repository runs or publishes.
+- A weakness in the workflows under `.github/` that could let someone change what the repository runs or publishes.
 
 ## How to report
 
-Use GitHub's private vulnerability reporting (the tab Security, then Report a vulnerability), or write to [info@mtorun0x7cd.com](mailto:info@mtorun0x7cd.com), naming the file, the problem and how to see it. Do not open a public issue for it.
+Use GitHub's private vulnerability reporting (the Security tab, then Report a vulnerability), or write to [info@mtorun0x7cd.com](mailto:info@mtorun0x7cd.com), naming the file, the problem and how to see it. Do not open a public issue for it.
 
 ## What is not a vulnerability
 
