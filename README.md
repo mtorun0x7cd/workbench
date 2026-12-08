@@ -43,7 +43,7 @@ npx --yes markdownlint-cli2@0.23.3 "**/*.md"
 gitleaks git --redact --config .gitleaks.toml .
 ```
 
-The hook in `.githooks/pre-commit` scans the staged changes with gitleaks. Where gitleaks is not installed, it prints a warning and lets the commit pass.
+The hook in `.githooks/pre-commit` scans the staged changes with gitleaks. Where gitleaks is not installed, it refuses the commit; `ALLOW_MISSING_GITLEAKS=1` lets a single commit pass unscanned.
 
 ## Achievements
 
