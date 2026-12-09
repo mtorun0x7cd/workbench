@@ -66,6 +66,7 @@ Working this way also earns some of GitHub's profile achievements, such as Quick
 | [`FAQ.md`](FAQ.md) | two questions from the discussions, with their answers |
 | [`LICENSE`](LICENSE) | the MIT License |
 | [`SECURITY.md`](SECURITY.md) | how to report a security problem |
+| `cliff.toml` | the release notes from the commit history, built with git-cliff |
 
 ## License
 
