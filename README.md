@@ -47,7 +47,7 @@ The hook in `.githooks/pre-commit` scans the staged changes with gitleaks. Where
 
 ## Achievements
 
-Working this way also earns some of GitHub's profile achievements, such as Quickdraw for closing an issue within five minutes of opening it, and YOLO for merging a pull request without a review. Here a merge with no review requested did not earn YOLO, and one with a requested review still outstanding did ([#3](https://github.com/mtorun0x7cd/workbench/issues/3)). The achievements are not why this repository exists, and they are not hidden either: an issue or pull request that earns one says so.
+Working this way also earns some of GitHub's profile achievements, such as Quickdraw for closing an issue within five minutes of opening it, and YOLO for merging a pull request without a review. Here a merge with no review requested did not earn YOLO, and one with a requested review still outstanding did ([#3](https://github.com/mtorun0x7cd/workbench/issues/3)). The achievements are not why this repository exists; an issue or pull request that earns one says so.
 
 ## Contents
 
