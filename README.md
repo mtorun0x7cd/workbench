@@ -5,13 +5,13 @@ SPDX-License-Identifier: MIT
 
 # Workbench
 
-A sandbox for trying GitHub Actions workflows, repository settings and rulesets, issue and pull request flows, and releases before they reach the repositories of my published work. Those repositories are records, and every commit stays in their history; here a failed attempt costs nothing.
+A sandbox for trying out GitHub Actions workflows and pull requests, kept apart from the repositories of my published work. Those repositories are records, and every commit stays in their history; here a failed attempt costs nothing.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-1D4ED8?style=flat)](LICENSE)
 
 ## How it is used
 
-Every experiment starts as an issue and is carried out in a pull request. I work here alone, so my pull requests are merged without review. What holds here is then carried over. Others may open issues and pull requests as well; a reply is not guaranteed.
+Every experiment starts as an issue and is carried out in a pull request. My pull requests are merged without review; a collaborator takes part where an experiment needs a second account. What holds here is then carried over. Others may open issues and pull requests as well; a reply is not guaranteed.
 
 ## Experiments
 

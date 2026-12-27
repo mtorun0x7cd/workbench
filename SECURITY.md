@@ -7,7 +7,7 @@ SPDX-License-Identifier: MIT
 
 ## Scope
 
-This repository holds experiments with GitHub Actions workflows, repository settings and rulesets, issue and pull request flows, and releases. It ships no software for use.
+This repository holds experiments with GitHub Actions workflows and pull requests. It ships no software for use.
 
 ## What to report privately
 
