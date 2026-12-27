@@ -24,4 +24,4 @@ A workflow that does what its file says is not a vulnerability, and neither is a
 
 ## What to expect
 
-Reports are read. A reply or a fix is not guaranteed.
+I will confirm receipt as soon as I have read your report; how long a fix takes depends on the vulnerability. The rest, such as how long to hold back a publication, is set out under [Reporting vulnerabilities](https://mtorun0x7cd.com/contact#disclosure) on my website.
