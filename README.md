@@ -75,4 +75,4 @@ Working this way also earns some of GitHub's profile achievements, such as Quick
 
 ## Contact
 
-Mert Torun, [info@mtorun0x7cd.com](mailto:info@mtorun0x7cd.com)
+The [Contact](https://mtorun0x7cd.com/contact) page of my website says how to reach me.
