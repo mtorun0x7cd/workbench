@@ -21,4 +21,4 @@ From [discussion #5](https://github.com/mtorun0x7cd/workbench/discussions/5).
 
 Yes. From the root of the repository run `npx --yes markdownlint-cli2@0.23.3 "**/*.md"`. That is the same version with the same rules from `.markdownlint.jsonc` as the Docs workflow, so if it passes on your machine, it passes on the pull request too.
 
-From [discussion #6](https://github.com/mtorun0x7cd/workbench/discussions/6).
+From [discussion #6](https://github.com/mtorun0x7cd/workbench/discussions/6). The workflow has moved to a newer version since; [Run the checks locally](README.md#run-the-checks-locally) names the command with the version it runs now.
