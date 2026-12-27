@@ -65,12 +65,13 @@ Working this way also earns some of GitHub's profile achievements, such as Quick
 | `.markdownlint.jsonc` | the rules of the Markdown lint |
 | [`FAQ.md`](FAQ.md) | two questions from the discussions, with their answers |
 | [`LICENSE`](LICENSE) | the MIT License |
+| `LICENSES/`, `REUSE.toml` | the licence texts in the form REUSE 3.3 expects, and the licence of the picture of the social card, which has no room for an SPDX comment |
 | [`SECURITY.md`](SECURITY.md) | how to report a security problem |
 | `cliff.toml` | the release notes from the commit history, built with git-cliff |
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). The lettering mtorun0x7cd on the social card is not covered by the MIT License; [its own terms](LICENSES/LicenseRef-mtorun0x7cd-lettering.txt) apply.
 
 ## Contact
 
