@@ -40,7 +40,7 @@ The two commands the checks run:
 
 ```sh
 npx --yes markdownlint-cli2@0.25.0 "**/*.md"
-gitleaks git --redact --config .gitleaks.toml .
+gitleaks git --redact --config .gitleaks.toml --log-opts='--full-history --all --diff-merges=first-parent' .
 ```
 
 The hook in `.githooks/pre-commit` scans the staged changes with gitleaks. Where gitleaks is not installed, it refuses the commit; `ALLOW_MISSING_GITLEAKS=1` lets a single commit pass unscanned.
