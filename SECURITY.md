@@ -16,7 +16,7 @@ This repository holds experiments with GitHub Actions workflows and pull request
 
 ## How to report
 
-Use GitHub's private vulnerability reporting (the Security tab, then Report a vulnerability), or write to [info@mtorun0x7cd.com](mailto:info@mtorun0x7cd.com), naming the file, the problem and how to see it. Do not open a public issue for it.
+Use GitHub's private vulnerability reporting (the Security and quality tab, then Report a vulnerability), or write to [info@mtorun0x7cd.com](mailto:info@mtorun0x7cd.com), naming the file, the problem and how to see it. Do not open a public issue for it.
 
 ## What is not a vulnerability
 
