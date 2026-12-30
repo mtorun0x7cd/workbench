@@ -18,6 +18,7 @@ An experiment usually starts as an issue and is carried out in a pull request; o
 | What was tried | Result | Carried over |
 | --- | --- | --- |
 | A Markdown lint and a secret scan on every pull request and every push to `main` (2026-10-09, [#1](https://github.com/mtorun0x7cd/workbench/issues/1), [#2](https://github.com/mtorun0x7cd/workbench/pull/2)) | Both checks passed ([runs](https://github.com/mtorun0x7cd/workbench/pull/2/checks)). They were not required checks, so the merge did not wait for the Markdown lint, which finished seven seconds after it. | Yes. The works run the same two checks. |
+| A secret that only a merge commit brings (2026-12-30, in a local copy) | By default, gitleaks 8.30.1 did not find it, because it reads no merge commit. With the options that the [secret scan](.github/workflows/secret-scan.yml) now passes, it did. | Not yet. |
 
 An experiment enters the table once it has a result.
 
